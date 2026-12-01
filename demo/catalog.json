@@ -1,0 +1,155 @@
+{
+ "updated": "2026-01-31",
+ "items": [
+  {
+   "id": 900001,
+   "name": "Тестовая курица с рисом",
+   "price": 260,
+   "weight": "300 г",
+   "cls": "hot",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-10"
+  },
+  {
+   "id": 900002,
+   "name": "Выдуманные котлеты с пюре",
+   "price": 277,
+   "weight": "310 г",
+   "cls": "hot",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-11"
+  },
+  {
+   "id": 900003,
+   "name": "Условная паста с овощами",
+   "price": 294,
+   "weight": "320 г",
+   "cls": "hot",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-12"
+  },
+  {
+   "id": 900004,
+   "name": "Демо-гуляш с гречкой",
+   "price": 311,
+   "weight": "330 г",
+   "cls": "hot",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-13"
+  },
+  {
+   "id": 900005,
+   "name": "Пример плова с бараниной",
+   "price": 328,
+   "weight": "340 г",
+   "cls": "hot",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-14"
+  },
+  {
+   "id": 900006,
+   "name": "Учебные биточки с булгуром",
+   "price": 345,
+   "weight": "350 г",
+   "cls": "hot",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-15"
+  },
+  {
+   "id": 900007,
+   "name": "Демо-борщ",
+   "price": 180,
+   "weight": "300 г",
+   "cls": "soup",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-16"
+  },
+  {
+   "id": 900008,
+   "name": "Тестовый суп-пюре тыквенный",
+   "price": 197,
+   "weight": "310 г",
+   "cls": "soup",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-17"
+  },
+  {
+   "id": 900009,
+   "name": "Условный харчо",
+   "price": 214,
+   "weight": "320 г",
+   "cls": "soup",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-18"
+  },
+  {
+   "id": 900010,
+   "name": "Пример куриного супа",
+   "price": 231,
+   "weight": "330 г",
+   "cls": "soup",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-19"
+  },
+  {
+   "id": 900011,
+   "name": "Демо-салат с тунцом",
+   "price": 150,
+   "weight": "200 г",
+   "cls": "salad_snack",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-20"
+  },
+  {
+   "id": 900012,
+   "name": "Тестовый салат «Овощной»",
+   "price": 167,
+   "weight": "210 г",
+   "cls": "salad_snack",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-21"
+  },
+  {
+   "id": 900013,
+   "name": "Условный цезарь",
+   "price": 184,
+   "weight": "220 г",
+   "cls": "salad_snack",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-22"
+  },
+  {
+   "id": 900014,
+   "name": "Пример винегрета",
+   "price": 201,
+   "weight": "230 г",
+   "cls": "salad_snack",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-23"
+  },
+  {
+   "id": 900015,
+   "name": "Учебная закуска с сыром",
+   "price": 218,
+   "weight": "240 г",
+   "cls": "salad_snack",
+   "image": null,
+   "url": null,
+   "first_seen": "2026-01-24"
+  }
+ ]
+}
