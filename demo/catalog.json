@@ -10,7 +10,8 @@
    "cls": "hot",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-10"
+   "first_seen": "2026-01-10",
+   "in_stock": true
   },
   {
    "id": 900002,
@@ -20,7 +21,8 @@
    "cls": "hot",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-11"
+   "first_seen": "2026-01-11",
+   "in_stock": false
   },
   {
    "id": 900003,
@@ -30,7 +32,8 @@
    "cls": "hot",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-12"
+   "first_seen": "2026-01-12",
+   "in_stock": true
   },
   {
    "id": 900004,
@@ -40,7 +43,8 @@
    "cls": "hot",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-13"
+   "first_seen": "2026-01-13",
+   "in_stock": true
   },
   {
    "id": 900005,
@@ -50,7 +54,8 @@
    "cls": "hot",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-14"
+   "first_seen": "2026-01-14",
+   "in_stock": true
   },
   {
    "id": 900006,
@@ -60,7 +65,8 @@
    "cls": "hot",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-15"
+   "first_seen": "2026-01-15",
+   "in_stock": true
   },
   {
    "id": 900007,
@@ -70,7 +76,8 @@
    "cls": "soup",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-16"
+   "first_seen": "2026-01-16",
+   "in_stock": true
   },
   {
    "id": 900008,
@@ -80,7 +87,8 @@
    "cls": "soup",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-17"
+   "first_seen": "2026-01-17",
+   "in_stock": true
   },
   {
    "id": 900009,
@@ -90,7 +98,8 @@
    "cls": "soup",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-18"
+   "first_seen": "2026-01-18",
+   "in_stock": true
   },
   {
    "id": 900010,
@@ -100,7 +109,8 @@
    "cls": "soup",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-19"
+   "first_seen": "2026-01-19",
+   "in_stock": true
   },
   {
    "id": 900011,
@@ -110,7 +120,8 @@
    "cls": "salad_snack",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-20"
+   "first_seen": "2026-01-20",
+   "in_stock": true
   },
   {
    "id": 900012,
@@ -120,7 +131,8 @@
    "cls": "salad_snack",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-21"
+   "first_seen": "2026-01-21",
+   "in_stock": true
   },
   {
    "id": 900013,
@@ -130,7 +142,8 @@
    "cls": "salad_snack",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-22"
+   "first_seen": "2026-01-22",
+   "in_stock": true
   },
   {
    "id": 900014,
@@ -140,7 +153,8 @@
    "cls": "salad_snack",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-23"
+   "first_seen": "2026-01-23",
+   "in_stock": true
   },
   {
    "id": 900015,
@@ -150,7 +164,8 @@
    "cls": "salad_snack",
    "image": null,
    "url": null,
-   "first_seen": "2026-01-24"
+   "first_seen": "2026-01-24",
+   "in_stock": true
   }
  ]
 }

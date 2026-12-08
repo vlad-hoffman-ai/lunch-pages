@@ -28,9 +28,11 @@ function atOf(votes, item) {
 
 const cmpDesc = (a, b) => (a < b ? 1 : a > b ? -1 : 0);
 
+// An item without `in_stock` (an older catalog copy) counts as in stock.
 export function unrated(catalog, votes) {
   return catalog.items
-    .filter(i => RATED_CLASSES.includes(i.cls) && voteOf(votes, i) === null)
+    .filter(i => RATED_CLASSES.includes(i.cls) && i.in_stock !== false
+      && voteOf(votes, i) === null)
     .sort((a, b) => cmpDesc(a.first_seen || "", b.first_seen || "") || b.id - a.id);
 }
 

@@ -38,6 +38,16 @@ test("unrated with null / garbage votes", () => {
   const votes = {"1": "like", "2": {vote: "maybe"}, "3": null, "5": v("like")};
   assert.deepEqual(unrated(cat, votes).map(i => i.id), [3, 2, 1]);
 });
+test("unrated hides in_stock false, keeps true and absent; rated/poolCounts ignore the flag", () => {
+  const items = [
+    {...it(21, "hot"), in_stock: false}, {...it(22, "hot"), in_stock: true}, it(23, "hot"),
+    {...it(24, "hot"), in_stock: false},
+  ];
+  const V = {"24": v("like")};
+  assert.deepEqual(unrated({items}, {}).map(i => i.id), [23, 22]);
+  assert.deepEqual(rated({items}, V).map(r => r.item.id), [24]);
+  assert.equal(poolCounts({items}, V, {}).vlad_hot, 1);
+});
 test("rated: sorted by at desc, missing at last, then id desc; unknown ids ignored", () => {
   const votes = {
     "1": v("like", "2026-11-02T10:00:00Z"),

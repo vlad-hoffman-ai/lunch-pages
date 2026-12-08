@@ -214,6 +214,10 @@ async function main() {
   if (!user || (!demo && !key)) return blockAuth();
   try {
     const cat = await getJson(demo ? "demo/catalog.json" : "catalog.json");
+    if (!demo && cat.data === null && cat.sha === undefined) {
+      return showBlock("ключ не видит данные",
+        "У ключа нужен доступ к репозиторию lunch-votes и право Contents: Read and write.");
+    }
     if (!cat.data || !Array.isArray(cat.data.items)) throw new Error("catalog");
     state.catalog = cat.data;
     await Promise.all([loadVotes("vlad"), loadVotes("marina")]);
