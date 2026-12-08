@@ -55,7 +55,12 @@ export function orderablePrice(price, maxItem = 500) {
   return Number.isFinite(price) && price > 0 && price <= maxItem;
 }
 
-export function poolCounts(catalog, votesVlad, votesMarina, maxItem = 500) {
+export function catalogMaxItem(catalog) {
+  const m = catalog && catalog.max_item;
+  return typeof m === "number" && Number.isFinite(m) && m > 0 ? m : 500;
+}
+
+export function poolCounts(catalog, votesVlad, votesMarina, maxItem = catalogMaxItem(catalog)) {
   const c = {vlad_hot: 0, vlad_soup: 0, marina_hot: 0, marina_soup: 0, shared_salad: 0};
   for (const i of catalog.items) {
     if (!orderablePrice(i.price, maxItem)) continue;

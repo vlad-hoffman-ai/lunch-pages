@@ -141,6 +141,17 @@ test("buildPutInit: keepalive switches off exactly when the body reaches 60000 b
 
 // --- final-review fixes ---------------------------------------------------------------
 
+test("poolCounts: the cap comes from catalog.max_item, 500 when absent or garbage", () => {
+  const items = [it(1, "hot", 550)];
+  const V = {"1": v("like")};
+  assert.equal(poolCounts({items, max_item: 600}, V, {}).vlad_hot, 1);
+  assert.equal(poolCounts({items}, V, {}).vlad_hot, 0);
+  for (const bad of ["600", 0, -1]) {
+    assert.equal(poolCounts({items, max_item: bad}, V, {}).vlad_hot, 0);
+    assert.equal(poolCounts({items: [it(1, "hot", 500)], max_item: bad}, V, {}).vlad_hot, 1);
+  }
+});
+
 test("poolCounts: missing, non-numeric or non-positive price is not orderable (F1)", () => {
   const items = [
     it(1, "hot", 0), {...it(2, "hot"), price: undefined}, {...it(3, "hot"), price: null},
